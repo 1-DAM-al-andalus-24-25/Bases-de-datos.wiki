@@ -1,1 +1,1 @@
-Welcome to the Bases-de-datos wiki!
+Bienvenido a la wiki de clase
